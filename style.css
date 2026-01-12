@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #fff;
+  color: #222;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 5%;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+}
+.navbar nav a {
+  margin-right: 25px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+.btn-primary {
+  background: linear-gradient(90deg, #ff6b6b, #ff8b5f);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-outline {
+  background: transparent;
+  border: 2px solid #ff6b6b;
+  padding: 10px 22px;
+  border-radius: 12px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #ff6b6b;
+}
+.hero {
+  display: flex;
+  padding: 80px 5%;
+  align-items: center;
+  gap: 60px;
+  background: linear-gradient(180deg, #fff, #ffe7e2);
+}
+.hero-text h1 {
+  font-size: 44px;
+  line-height: 1.2;
+}
+.hero-text h1 span {
+  color: #ff6b6b;
+}
+.hero-text p {
+  font-size: 18px;
+  margin: 14px 0 28px;
+  color: #555;
+}
+.cta-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.cta-row input {
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  flex: 1;
+  font-size: 16px;
+}
+.hero-img img {
+  width: 460px;
+  border-radius: 24px;
+  box-shadow: 0px 10px 40px rgba(255, 100, 100, 0.15);
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #fff;
+  margin-top: 40px;
+  color: #777;
+}
